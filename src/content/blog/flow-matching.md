@@ -1,4 +1,4 @@
-date: 17/05/2026
+date: 7/12/2026
 
 # A Primer on Flow Matching
 

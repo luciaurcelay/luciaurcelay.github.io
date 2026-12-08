@@ -76,11 +76,7 @@ export default function HeroSection() {
             <strong>structure-based generative models</strong>, flow matching and diffusion,
             alongside <strong>protein language models</strong>. I am also drawn 
             to their applications to <strong>drug discovery</strong>, with a focus on{' '}
-            <strong>antibody design</strong> for <strong>immunotherapy</strong> and{' '}
-            <strong>oncology</strong>. Current work focuses on benchmarking <strong>motif-scaffolding</strong> models 
-            and using <strong>evolutionary patterns</strong> in proteins
-            and encoding them as design principles for{' '}
-            <strong>de novo protein generation</strong>.
+            <strong>immunotherapy</strong> and{' '} <strong>oncology</strong>.
           </p>
           <p className="text-primary-light">
             I'm always open to new collaborations, feel free to{' '}
