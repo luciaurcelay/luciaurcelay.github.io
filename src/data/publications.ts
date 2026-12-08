@@ -14,7 +14,6 @@ export const publications: Publication[] = [
       'Stroma: A Unified Benchmark for Motif Scaffolding Across Protein Generative Paradigms',
     authors: 'Lucia Urcelay, Romain Pastre, Noelia Ferruz',
     venue: 'In peer review, 2026',
-    paperUrl: '/papers/stroma_urcelay.pdf',
   },
   {
     year: '2026',
